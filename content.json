@@ -106,25 +106,25 @@
       "subtitle": "Reconstructing wind fields from incomplete sensor data",
       "category": "research",
       "type": "Research · Synthetic wind fields",
-      "desc": "I compared eight reconstruction methods across 872 held-out synthetic wind fields. A classical estimator had the lowest error. The time histories show where even that method missed rapid fluctuations.",
+      "desc": "I tested how well 40 noisy sensors could recover wind histories at 60 missing locations on a simulated wind plane. The best method depended on how the wind fields were generated.",
       "stack": [
         "PyTorch",
         "PhysicsNeMo",
         "NVIDIA L4",
         "Scientific ML"
       ],
-      "metric": "5.55×",
-      "metricLabel": "measured VAE optimizer-step speedup",
-      "problem": "Scientific ML needs both numerical equivalence and physically credible outputs. Faster code is useful only when the comparison isolates what changed.",
-      "built": "I reproduced constrained latent flow-matching computations in PhysicsNeMo and vectorized an analytical frequency-dependent target. I evaluated held-out synthetic wind reconstruction against classical baselines.",
-      "proof": "The public final-completion notebook records a four-arm NVIDIA L4 comparison: median full VAE optimizer-step time fell from 268.1946 ms to 48.3596 ms. It records 164 matched VAE gradient tensors and 20 controlled optimizer updates. Original stored figures show the remaining temporal and spectral-fidelity limits.",
-      "scope": "The public portable release reproduces all eight methods’ metrics from frozen predictions, regenerates three classical baselines from observed sensors only, and matches seven bootstrap intervals. CUDA model inference, training and benchmark timing were not rerun. The complete historical archive remains a separate artifact.",
+      "metric": "40 / 100",
+      "metricLabel": "locations observed in the simulated wind plane",
+      "problem": "How well can a sparse set of noisy sensors recover complete wind histories at unobserved locations?",
+      "built": "I compared frequency-resolved reconstruction with spatial and short-window estimators, then tested whether the result carried over to independently generated Gaussian fields.",
+      "proof": "Frequency-resolved conditioning outperformed the instantaneous spatial baseline on previously analyzed simulator fields with matched noise information. Separable kriging had lower error on both Gaussian test cohorts.",
+      "scope": "The December release includes a manuscript, supplemental methods, code and a reproducible Gaussian experiment. The browser demo draws from the November replay.",
       "reference": "https://ntrs.nasa.gov/citations/20250007145",
       "report": "wind-vision.html",
       "publicEvidence": "Public test data, frozen predictions, locked protocol, CPU replay tools and fresh-extraction receipt. Original RC2 model candidate separately included; 108 file hashes verified.",
       "repo": "wind-vision-research",
       "walkthrough": "walkthroughs.html#wind",
-      "release": "https://github.com/Prakhar2828/wind-vision-research/releases/tag/results-replay-v1"
+      "release": "https://github.com/Prakhar2828/wind-vision-research/releases/tag/wind-vision-research-2026-12-11"
     },
     {
       "id": "condition",
@@ -155,8 +155,8 @@
       "org": "NASA Langley",
       "unit": "Center Operations Directorate",
       "role": "AI-Augmented Software Engineer · OSTEM Intern",
-      "date": "AUG 2026 — PRESENT",
-      "summary": "Learning what it means to build software people at NASA rely on.",
+      "date": "AUG 2026 – DEC 2026",
+      "summary": "I learned what it means to build software people at NASA rely on.",
       "tags": [
         "Tiger Team selection",
         "Operations software",
@@ -170,7 +170,7 @@
         "Verified controlled Oracle / SQL Server write-back behavior across nine Oracle tables and checked facility-closure data parity across 6,459 room records in the test environment.",
         "Authored 25+ test, migration, configuration-management and handoff artifacts across the portfolio, working with process owners and database administrators on release readiness and production feedback."
       ],
-      "extra": "The applications support a center with roughly 200 facilities and 3,400 civil-service and contractor personnel; those are center-wide figures. My migration work entered controlled testing. The Tiger Team work investigates human-reviewed hazard evidence, MAXIMO asset matching and maintenance-data feasibility. I’m also developing public-data studies in predictive maintenance and Wind VISION."
+      "extra": "The applications support a center with roughly 200 facilities and 3,400 civil-service and contractor personnel; those are center-wide figures. My migration work entered controlled testing. The Tiger Team work investigated human-reviewed hazard evidence, MAXIMO asset matching and maintenance-data feasibility. I also completed public-data studies in predictive maintenance and sparse wind reconstruction."
     },
     {
       "org": "Gruve / AI-Fabrik",
