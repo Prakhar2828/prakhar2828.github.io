@@ -156,7 +156,7 @@
       "unit": "Center Operations Directorate",
       "role": "AI-Augmented Software Engineer · OSTEM Intern",
       "date": "AUG 2026 – DEC 2026",
-      "summary": "I learned what it means to build software people at NASA rely on.",
+      "summary": "Learning what it means to build software people at NASA rely on.",
       "tags": [
         "Tiger Team selection",
         "Operations software",
@@ -170,7 +170,7 @@
         "Verified controlled Oracle / SQL Server write-back behavior across nine Oracle tables and checked facility-closure data parity across 6,459 room records in the test environment.",
         "Authored 25+ test, migration, configuration-management and handoff artifacts across the portfolio, working with process owners and database administrators on release readiness and production feedback."
       ],
-      "extra": "The applications support a center with roughly 200 facilities and 3,400 civil-service and contractor personnel; those are center-wide figures. My migration work entered controlled testing. The Tiger Team work investigated human-reviewed hazard evidence, MAXIMO asset matching and maintenance-data feasibility. I also completed public-data studies in predictive maintenance and sparse wind reconstruction."
+      "extra": "The applications support a center with roughly 200 facilities and 3,400 civil-service and contractor personnel; those are center-wide figures. My migration work entered controlled testing. The Tiger Team work investigated human-reviewed hazard evidence, MAXIMO asset matching and maintenance-data feasibility. I also developed public-data studies in predictive maintenance and Wind VISION."
     },
     {
       "org": "Gruve / AI-Fabrik",
